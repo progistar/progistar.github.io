@@ -50,6 +50,13 @@ title: "Members"
         <span class="email">✉ shinala0602@gmail.com</span>
       </div>
     </div>
+    <div class="member-card">
+      <div class="member-avatar">이</div>
+      <div class="member-info">
+        <h4>이효진</h4>
+        <span class="email">✉ aquarius8139@kookmin.ac.kr</span>
+      </div>
+    </div>
   </div>
 </div>
 
@@ -58,13 +65,6 @@ title: "Members"
     <span class="dot" style="background: #9ca3af;"></span> B.S. Students
   </div>
   <div class="members-grid">
-    <div class="member-card">
-      <div class="member-avatar">이</div>
-      <div class="member-info">
-        <h4>이효진</h4>
-        <span class="email">✉ aquarius8139@kookmin.ac.kr</span>
-      </div>
-    </div>
     <div class="member-card">
       <div class="member-avatar">이</div>
       <div class="member-info">
